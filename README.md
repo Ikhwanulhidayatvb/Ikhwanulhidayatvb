@@ -13,17 +13,6 @@
   <img src="https://komarev.com/ghpvc/?username=Ikhwanulhidayatvb&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
 
-<br/>
-
-<!-- TENTANG SAYA -->
-### 👨‍💻 Tentang Saya
-- 🔭 Saat ini sedang mengerjakan proyek berbasis **Web & Python**
-- 🌱 Sedang mendalami **React** dan pengembangan aplikasi modern
-- 💬 Tanya saya seputar **JavaScript, Python, HTML, dan CSS**
-- ⚡ Fun fact: *Ngoding paling lancar saat malam hari ditemani kopi*
-
-<br/>
-
 <!-- TECH STACK (VERSI IKON MODERN) -->
 <h3 align="center">🛠️ Tech Stack & Tools</h3>
 <p align="center">
