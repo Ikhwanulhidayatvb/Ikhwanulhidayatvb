@@ -16,7 +16,7 @@
 <br/>
 
 <!-- TECH STACK (VERSI IKON MODERN) -->
-<h3 align="center">🛠️ Tech Stack & Tools</h3>
+<h3 align="center">Tech Stack & Tools</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,html,css,react,git,github,vscode" alt="Tech Stack" />
 </p>
@@ -24,7 +24,7 @@
 <br/>
 
 <!-- STATISTIK & AKTIVITAS -->
-<h3 align="center">📊 GitHub Analytics</h3>
+<h3 align="center">GitHub Analytics</h3>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Ikhwanulhidayatvb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
@@ -36,7 +36,7 @@
 <br/>
 
 <!-- MEDIA SOSIAL -->
-<h3 align="center">📫 Connect with Me</h3>
+<h3 align="center">Connect with Me</h3>
 <p align="center">
   <a href="https://www.instagram.com/bugudigi_bud" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
