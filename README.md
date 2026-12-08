@@ -6,7 +6,8 @@
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 <h3 align="center">GitHub Stats</h3>
+<h3 align="center">GitHub Stats</h3>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ikhwanulhidayatvb&show_icons=true&theme=tokyonight" alt="Statistik GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikhwanulhidayatvb&layout=compact&theme=tokyonight" alt="Bahasa Teratas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ikhwanulhidayatvb&show_icons=true&theme=tokyonight" alt="Statistik GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ikhwanulhidayatvb&layout=compact&theme=tokyonight" alt="Bahasa Teratas" />
 </p>
