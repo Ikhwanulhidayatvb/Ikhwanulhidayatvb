@@ -13,6 +13,8 @@
   <img src="https://komarev.com/ghpvc/?username=Ikhwanulhidayatvb&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
 
+<br/>
+
 <!-- TECH STACK (VERSI IKON MODERN) -->
 <h3 align="center">🛠️ Tech Stack & Tools</h3>
 <p align="center">
@@ -30,15 +32,16 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ikhwanulhidayatvb&theme=tokyonight" alt="Activity Graph" />
 </p>
+
 <br/>
 
 <!-- MEDIA SOSIAL -->
 <h3 align="center">📫 Connect with Me</h3>
 <p align="center">
-  <a href="https:https://www.instagram.com/bugudigi_bud" target="_blank">
+  <a href="https://www.instagram.com/bugudigi_bud" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https:https://www.linkedin.com/in/ikhwanul-hidayat-87a196314" target="_blank">
+  <a href="https://www.linkedin.com/in/ikhwanul-hidayat-87a196314" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:ikhwanulhidayat22@gmail.com">
